@@ -1,0 +1,8 @@
+{
+  "name": "Smart Expense Voice Assistant",
+  "description": "A voice-first expense management app that lets you log transactions and analyze your spending through natural conversation.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
